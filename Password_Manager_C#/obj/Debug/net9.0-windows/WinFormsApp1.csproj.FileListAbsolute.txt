@@ -1,0 +1,38 @@
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Properties.Resources.resources
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Pict.resources
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.PictAdd.resources
+Z:\Колледж\РПО-24-1\Нужнов Кирилл\С#\!Пузиков\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.PictEdit.resources
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Pict.resources
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.PictAdd.resources
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.PictEdit.resources
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.Properties.Resources.resources
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\User0\Desktop\Дз\Колледж\ООП_C#\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll
